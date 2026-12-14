@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 25% 4%;
+    --foreground: 210 20% 92%;
+    --card: 220 20% 7%;
+    --card-foreground: 210 20% 92%;
+    --popover: 220 20% 6%;
+    --popover-foreground: 210 20% 92%;
+    --primary: 155 100% 43%;
+    --primary-foreground: 220 25% 4%;
+    --secondary: 220 15% 14%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 220 15% 14%;
+    --muted-foreground: 210 10% 60%;
+    --accent: 170 100% 45%;
+    --accent-foreground: 220 25% 4%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 160 30% 15%;
+    --input: 220 15% 14%;
+    --ring: 155 100% 43%;
+    --radius: 0.75rem;
+    --sidebar-background: 220 20% 5%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 155 100% 43%;
+    --sidebar-primary-foreground: 220 25% 4%;
+    --sidebar-accent: 220 15% 14%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 160 30% 15%;
+    --sidebar-ring: 155 100% 43%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  code, .font-mono {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px hsl(var(--primary) / 0.5),
+                 0 0 20px hsl(var(--primary) / 0.3),
+                 0 0 40px hsl(var(--primary) / 0.1);
+  }
+  .terminal-glow {
+    box-shadow: 0 0 5px hsl(var(--primary) / 0.3),
+                0 0 10px hsl(var(--primary) / 0.2),
+                inset 0 0 20px hsl(var(--primary) / 0.05);
+  }
+  .card-glow:hover {
+    box-shadow: 0 0 15px hsl(var(--primary) / 0.15),
+                0 0 30px hsl(var(--primary) / 0.1);
+  }
+}
